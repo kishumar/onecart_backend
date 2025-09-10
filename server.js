@@ -10,12 +10,12 @@ import ProductRouter from "./routes/productRoutes.js"
 import cartRouter from "./routes/cartRoutes.js"
 import orderRouter from "./routes/orderRoutes.js"
 
-const port=process.env.PORT || 4000
+const port=process.env.PORT || 5000
 const app=express()
 connectDB();
 
 app.use(cors({
-    origin:["https://ecommerceapp-lac.vercel.app/" ,"http://localhost:5174"],
+    origin:["https://ecommerceapp-lac.vercel.app/" ,"http://localhost:5174" , "http://localhost:5173"],
     credentials:true,
 }))
 app.use(cookieParser())
